@@ -1,0 +1,26 @@
+name: Validate places data
+
+on:
+  pull_request:
+    paths:
+      - "data/places.json"
+      - "images/**"
+      - "scripts/validate-places.js"
+      - ".github/workflows/validate-places.yml"
+  push:
+    branches:
+      - master
+    paths:
+      - "data/places.json"
+      - "images/**"
+
+jobs:
+  validate-places-data:
+    name: validate-places-data
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: node scripts/validate-places.js
