@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>주말 어디갈까</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>주말 어디갈까</h1>
+    <p class="intro">이번 주말, 어디 갈지 고민될 때</p>
+  </header>
+
+  <main>
+    <section class="region-select" aria-label="지역 선택">
+      <div id="regionButtons" class="region-buttons"></div>
+    </section>
+
+    <section class="results">
+      <h2 id="resultTitle">지역을 선택해 보세요</h2>
+      <div id="cardGrid" class="card-grid"></div>
+      <p id="emptyMessage" class="empty-message" hidden></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>장소 정보는 참고용이며, 방문 전 최신 운영 정보를 확인해 주세요.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

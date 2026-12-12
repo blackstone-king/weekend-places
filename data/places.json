@@ -1,0 +1,131 @@
+{
+  "regions": ["서울", "부산", "강릉", "제주도"],
+  "places": [
+    {
+      "region": "서울",
+      "name": "경복궁",
+      "desc": "조선 왕조 대표 궁궐, 한복 명소",
+      "kind": "궁궐",
+      "source": "https://mediahub.seoul.go.kr/archives/2013628"
+    },
+    {
+      "region": "서울",
+      "name": "창덕궁",
+      "desc": "유네스코 세계유산에 등재된 궁궐",
+      "kind": "궁궐",
+      "source": "https://mediahub.seoul.go.kr/archives/2019140"
+    },
+    {
+      "region": "서울",
+      "name": "남산(N서울타워)",
+      "desc": "서울 전경이 한눈에 보이는 전망대",
+      "kind": "전망대",
+      "source": "https://mediahub.seoul.go.kr/archives/179422"
+    },
+    {
+      "region": "서울",
+      "name": "북촌한옥마을",
+      "desc": "전통 한옥이 모여있는 역사 마을",
+      "kind": "마을",
+      "source": "https://mediahub.seoul.go.kr/archives/2013411"
+    },
+    {
+      "region": "서울",
+      "name": "국립중앙박물관",
+      "desc": "수십만 점 유물을 소장한 국립 박물관",
+      "kind": "박물관",
+      "source": "https://www.trazy.com/ko/theme/master_seoul"
+    },
+    {
+      "region": "서울",
+      "name": "명동",
+      "desc": "쇼핑과 길거리 음식의 중심 거리",
+      "kind": "거리",
+      "source": "https://www.trazy.com/ko/theme/master_seoul"
+    },
+    {
+      "region": "부산",
+      "name": "해운대해수욕장",
+      "desc": "부산을 대표하는 해변 관광지",
+      "kind": "해변",
+      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4"
+    },
+    {
+      "region": "부산",
+      "name": "광안리해수욕장",
+      "desc": "광안대교 야경이 아름다운 해변",
+      "kind": "해변",
+      "source": "https://blog.namanecard.com/busan-haeundae-gwangalli-course/"
+    },
+    {
+      "region": "부산",
+      "name": "감천문화마을",
+      "desc": "산비탈 색색 집과 벽화가 있는 마을",
+      "kind": "마을",
+      "source": "https://busanhaps.com/?p=31"
+    },
+    {
+      "region": "부산",
+      "name": "태종대",
+      "desc": "절벽과 바다가 어우러진 해안 공원",
+      "kind": "공원",
+      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4"
+    },
+    {
+      "region": "부산",
+      "name": "자갈치시장",
+      "desc": "부산 대표 수산물 재래시장",
+      "kind": "시장",
+      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4"
+    },
+    {
+      "region": "부산",
+      "name": "해동용궁사",
+      "desc": "바다와 맞닿은 해안 사찰",
+      "kind": "사찰",
+      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4"
+    },
+    {
+      "region": "강릉",
+      "name": "경포대",
+      "desc": "호수와 바다를 함께 보는 누각 명승지",
+      "kind": "누각",
+      "source": "https://kr.trip.com/travel-guide/attraction/gangneung-si-14776/tourist-attractions/"
+    },
+    {
+      "region": "강릉",
+      "name": "안목해변",
+      "desc": "바다 전망 카페거리가 있는 해변",
+      "kind": "해변",
+      "source": "https://info.koreacharts.com/tour/127722/contents.html"
+    },
+    {
+      "region": "강릉",
+      "name": "오죽헌",
+      "desc": "율곡 이이와 신사임당의 생가",
+      "kind": "생가",
+      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004"
+    },
+    {
+      "region": "강릉",
+      "name": "정동진",
+      "desc": "바다와 가장 가까운 간이역, 해돋이 명소",
+      "kind": "기차역",
+      "source": "https://info.koreacharts.com/tour/2385664/contents.html"
+    },
+    {
+      "region": "강릉",
+      "name": "주문진",
+      "desc": "싱싱한 수산시장이 있는 항구",
+      "kind": "항구",
+      "source": "https://kr.trip.com/guide/theme/gangneung-summer-trip.html"
+    },
+    {
+      "region": "강릉",
+      "name": "초당순두부마을",
+      "desc": "두부 요리가 유명한 음식 마을",
+      "kind": "마을",
+      "source": "https://v.daum.net/v/BNW6Wxo953"
+    }
+  ]
+}
