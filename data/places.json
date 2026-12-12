@@ -1,229 +1,267 @@
 {
-  "regions": ["서울", "부산", "강릉", "경주", "제주도"],
+  "regions": [
+    "서울",
+    "부산",
+    "강릉",
+    "경주",
+    "제주도"
+  ],
   "places": [
     {
       "region": "서울",
       "name": "경복궁",
       "desc": "조선 왕조 대표 궁궐, 한복 명소",
       "kind": "궁궐",
-      "source": "https://mediahub.seoul.go.kr/archives/2013628"
+      "source": "https://mediahub.seoul.go.kr/archives/2013628",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg"
     },
     {
       "region": "서울",
       "name": "창덕궁",
       "desc": "유네스코 세계유산에 등재된 궁궐",
       "kind": "궁궐",
-      "source": "https://mediahub.seoul.go.kr/archives/2019140"
+      "source": "https://mediahub.seoul.go.kr/archives/2019140",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/960px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg"
     },
     {
       "region": "서울",
       "name": "남산(N서울타워)",
       "desc": "서울 전경이 한눈에 보이는 전망대",
       "kind": "전망대",
-      "source": "https://mediahub.seoul.go.kr/archives/179422"
+      "source": "https://mediahub.seoul.go.kr/archives/179422",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Seoul_Tower_%284394893276%29.jpg"
     },
     {
       "region": "서울",
       "name": "북촌한옥마을",
       "desc": "전통 한옥이 모여있는 역사 마을",
       "kind": "마을",
-      "source": "https://mediahub.seoul.go.kr/archives/2013411"
+      "source": "https://mediahub.seoul.go.kr/archives/2013411",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg/960px-Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg"
     },
     {
       "region": "서울",
       "name": "국립중앙박물관",
       "desc": "수십만 점 유물을 소장한 국립 박물관",
       "kind": "박물관",
-      "source": "https://www.trazy.com/ko/theme/master_seoul"
+      "source": "https://www.trazy.com/ko/theme/master_seoul",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/960px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg"
     },
     {
       "region": "서울",
       "name": "명동",
       "desc": "쇼핑과 길거리 음식의 중심 거리",
       "kind": "거리",
-      "source": "https://www.trazy.com/ko/theme/master_seoul"
+      "source": "https://www.trazy.com/ko/theme/master_seoul",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%EB%AA%85%EB%8F%998%EA%B8%B8_%EA%B1%B0%EB%A6%AC_%282020.03%29.jpg/960px-%EB%AA%85%EB%8F%998%EA%B8%B8_%EA%B1%B0%EB%A6%AC_%282020.03%29.jpg"
     },
     {
       "region": "부산",
       "name": "해운대해수욕장",
       "desc": "부산을 대표하는 해변 관광지",
       "kind": "해변",
-      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4"
+      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/960px-Haeundae_Beach_in_Busan.jpg"
     },
     {
       "region": "부산",
       "name": "광안리해수욕장",
       "desc": "광안대교 야경이 아름다운 해변",
       "kind": "해변",
-      "source": "https://blog.namanecard.com/busan-haeundae-gwangalli-course/"
+      "source": "https://blog.namanecard.com/busan-haeundae-gwangalli-course/",
+      "image": "https://thumb.wikimedia.org/wikipedia/ko/thumb/b/b9/P080713002.jpg/960px-P080713002.jpg"
     },
     {
       "region": "부산",
       "name": "감천문화마을",
       "desc": "산비탈 색색 집과 벽화가 있는 마을",
       "kind": "마을",
-      "source": "https://busanhaps.com/?p=31"
+      "source": "https://busanhaps.com/?p=31",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg/960px-Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg"
     },
     {
       "region": "부산",
       "name": "태종대",
       "desc": "절벽과 바다가 어우러진 해안 공원",
       "kind": "공원",
-      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4"
+      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Korea-Busan-Taejongdae-03.jpg/960px-Korea-Busan-Taejongdae-03.jpg"
     },
     {
       "region": "부산",
       "name": "자갈치시장",
       "desc": "부산 대표 수산물 재래시장",
       "kind": "시장",
-      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4"
+      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jagalchi_Market_20200523_019.jpg/960px-Jagalchi_Market_20200523_019.jpg"
     },
     {
       "region": "부산",
       "name": "해동용궁사",
       "desc": "바다와 맞닿은 해안 사찰",
       "kind": "사찰",
-      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4"
+      "source": "https://visitbusan.net/archive/recomdImage/list.nm?menuCd=4",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg/960px-%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg"
     },
     {
       "region": "강릉",
       "name": "경포대",
       "desc": "호수와 바다를 함께 보는 누각 명승지",
       "kind": "누각",
-      "source": "https://kr.trip.com/travel-guide/attraction/gangneung-si-14776/tourist-attractions/"
+      "source": "https://kr.trip.com/travel-guide/attraction/gangneung-si-14776/tourist-attractions/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gyeongpodae_Pavilion_Gangneung.JPG/960px-Gyeongpodae_Pavilion_Gangneung.JPG"
     },
     {
       "region": "강릉",
       "name": "안목해변",
       "desc": "바다 전망 카페거리가 있는 해변",
       "kind": "해변",
-      "source": "https://info.koreacharts.com/tour/127722/contents.html"
+      "source": "https://info.koreacharts.com/tour/127722/contents.html",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg"
     },
     {
       "region": "강릉",
       "name": "오죽헌",
       "desc": "율곡 이이와 신사임당의 생가",
       "kind": "생가",
-      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004"
+      "source": "https://m.seoul.co.kr/news/2015/04/30/20150430026004",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ojukheon_sarangchae.jpg/960px-Ojukheon_sarangchae.jpg"
     },
     {
       "region": "강릉",
       "name": "정동진",
       "desc": "바다와 가장 가까운 간이역, 해돋이 명소",
       "kind": "기차역",
-      "source": "https://info.koreacharts.com/tour/2385664/contents.html"
+      "source": "https://info.koreacharts.com/tour/2385664/contents.html",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jeongdongjin_Station_20160804_145225.jpg/960px-Jeongdongjin_Station_20160804_145225.jpg"
     },
     {
       "region": "강릉",
       "name": "주문진",
       "desc": "싱싱한 수산시장이 있는 항구",
       "kind": "항구",
-      "source": "https://kr.trip.com/guide/theme/gangneung-summer-trip.html"
+      "source": "https://kr.trip.com/guide/theme/gangneung-summer-trip.html",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Jumunjin_Harbor_20220501_003.jpg/960px-Jumunjin_Harbor_20220501_003.jpg"
     },
     {
       "region": "강릉",
       "name": "초당순두부마을",
       "desc": "두부 요리가 유명한 음식 마을",
       "kind": "마을",
-      "source": "https://v.daum.net/v/BNW6Wxo953"
+      "source": "https://v.daum.net/v/BNW6Wxo953",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Chodang-dong_Community_service_center_20220502_001.jpg/960px-Chodang-dong_Community_service_center_20220502_001.jpg"
     },
     {
       "region": "경주",
       "name": "불국사",
       "desc": "유네스코 세계유산에 등재된 사찰",
       "kind": "사찰",
-      "source": "https://www.gyeongju.go.kr/webzine/GJstory/vol163/html/post/4206.html"
+      "source": "https://www.gyeongju.go.kr/webzine/GJstory/vol163/html/post/4206.html",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/960px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg"
     },
     {
       "region": "경주",
       "name": "석굴암",
       "desc": "신라 시대에 조성된 석굴 사원",
       "kind": "석굴",
-      "source": "https://www.korea.kr/news/reporterView.do?newsId=148973020"
+      "source": "https://www.korea.kr/news/reporterView.do?newsId=148973020",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg/960px-Front_view_of_Seokguram_from_front_chamber.jpg"
     },
     {
       "region": "경주",
       "name": "첨성대",
       "desc": "동양에서 가장 오래된 천문 관측대",
       "kind": "천문대",
-      "source": "https://www.gyeongju.go.kr/webzine/GJstory/vol151/html/sub1-3.html"
+      "source": "https://www.gyeongju.go.kr/webzine/GJstory/vol151/html/sub1-3.html",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cheomseongdae-1.jpg/960px-Cheomseongdae-1.jpg"
     },
     {
       "region": "경주",
       "name": "대릉원",
       "desc": "신라 왕릉이 모여 있는 고분군",
       "kind": "고분군",
-      "source": "https://kr.trip.com/blog/gyeongju-guide/"
+      "source": "https://kr.trip.com/blog/gyeongju-guide/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%EB%8C%80%EB%A6%89%EC%9B%90.jpg/960px-%EB%8C%80%EB%A6%89%EC%9B%90.jpg"
     },
     {
       "region": "경주",
       "name": "동궁과 월지",
       "desc": "신라 궁궐터, 야경이 아름다운 연못",
       "kind": "유적지",
-      "source": "https://m.seoul.co.kr/news/2022/03/24/20220324016001"
+      "source": "https://m.seoul.co.kr/news/2022/03/24/20220324016001",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%EB%8F%99%EA%B6%81%EA%B3%BC_%EC%9B%94%EC%A7%80.jpg/960px-%EB%8F%99%EA%B6%81%EA%B3%BC_%EC%9B%94%EC%A7%80.jpg"
     },
     {
       "region": "경주",
       "name": "양동마을",
       "desc": "유네스코 세계유산에 등재된 전통 마을",
       "kind": "마을",
-      "source": "https://travelmapjourney.com/gyeongju-history-culture-complete-guide-2025/"
+      "source": "https://travelmapjourney.com/gyeongju-history-culture-complete-guide-2025/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Yangdong_Village_20240113_047.jpg/960px-Yangdong_Village_20240113_047.jpg"
     },
     {
       "region": "경주",
       "name": "국립경주박물관",
       "desc": "신라 유물을 전시하는 국립 박물관",
       "kind": "박물관",
-      "source": "https://www.wkorea.com/?p=97559"
+      "source": "https://www.wkorea.com/?p=97559",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Korea-Gyeongju.National.Museum-02.jpg/960px-Korea-Gyeongju.National.Museum-02.jpg"
     },
     {
       "region": "경주",
       "name": "황리단길",
       "desc": "옛 정취와 카페가 어우러진 거리",
       "kind": "거리",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=529444"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=529444",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Hwanglidangil_Flea_Market.jpg/960px-Hwanglidangil_Flea_Market.jpg"
     },
     {
       "region": "제주도",
       "name": "성산일출봉",
       "desc": "유네스코 세계자연유산, 일출 명소",
       "kind": "분화구",
-      "source": "https://brunch.co.kr/@hongik/83"
+      "source": "https://brunch.co.kr/@hongik/83",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg/960px-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg"
     },
     {
       "region": "제주도",
       "name": "한라산",
       "desc": "한국 최고봉, 국립공원 등산로",
       "kind": "산",
-      "source": "https://kr.trip.com/blog/jeju-trip-guide/"
+      "source": "https://kr.trip.com/blog/jeju-trip-guide/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg/960px-KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg"
     },
     {
       "region": "제주도",
       "name": "만장굴",
       "desc": "세계 최대급 용암동굴",
       "kind": "동굴",
-      "source": "https://kr.trip.com/blog/jeju-trip-guide/"
+      "source": "https://kr.trip.com/blog/jeju-trip-guide/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%EB%A7%8C%EC%9E%A5%EA%B5%B4_%2824%29.jpg/960px-%EB%A7%8C%EC%9E%A5%EA%B5%B4_%2824%29.jpg"
     },
     {
       "region": "제주도",
       "name": "협재해수욕장",
       "desc": "에메랄드빛 바다와 흰 모래 해변",
       "kind": "해변",
-      "source": "https://tilnote.io/en/pages/6811aec13c3f2fc7099d36c8"
+      "source": "https://tilnote.io/en/pages/6811aec13c3f2fc7099d36c8",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/960px-Hyeopjae.jpg"
     },
     {
       "region": "제주도",
       "name": "우도",
       "desc": "산호 백사장이 있는 작은 섬",
       "kind": "섬",
-      "source": "https://thewiki.kr/w/제주여행"
+      "source": "https://thewiki.kr/w/제주여행",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Seobinbaeksa_by_jeon.jpg"
     },
     {
       "region": "제주도",
       "name": "천지연폭포",
       "desc": "서귀포 도심 속 폭포, 제주 3대 폭포",
       "kind": "폭포",
-      "source": "https://www.jeju.com/blog/jeju-best-travel-spots-route-tips"
+      "source": "https://www.jeju.com/blog/jeju-best-travel-spots-route-tips",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg/960px-Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg"
     }
   ]
 }

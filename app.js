@@ -51,6 +51,18 @@ function renderCards(places) {
     const card = document.createElement("article");
     card.className = "card";
 
+    if (place.image) {
+      const img = document.createElement("img");
+      img.className = "card-image";
+      img.src = place.image;
+      img.alt = place.name;
+      img.loading = "lazy";
+      card.appendChild(img);
+    }
+
+    const body = document.createElement("div");
+    body.className = "card-body";
+
     const kind = document.createElement("span");
     kind.className = "card-kind";
     kind.textContent = place.kind;
@@ -69,7 +81,8 @@ function renderCards(places) {
     source.rel = "noopener noreferrer";
     source.textContent = "출처 보기";
 
-    card.append(kind, title, desc, source);
+    body.append(kind, title, desc, source);
+    card.appendChild(body);
     cardGridEl.appendChild(card);
   });
 }
